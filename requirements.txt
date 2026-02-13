@@ -1,0 +1,13 @@
+# GUI框架 (Tkinter是Python内置的，不需要安装)
+# PySide6>=6.6.0  # 可选：如果使用PyQt版本
+
+# 数据获取
+yfinance>=0.2.36
+akshare>=1.12.0
+
+# K线图
+mplfinance>=0.12.10
+matplotlib>=3.7.0
+
+# 打包工具
+pyinstaller>=6.0.0
